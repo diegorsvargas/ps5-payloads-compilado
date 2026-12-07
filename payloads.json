@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.4.1/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.5.1/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
-      "version": "v0.4.1",
+      "version": "v0.5.1",
       "category": "Utilities & Tools",
-      "checksum": "ae052e0a35014ac911c207c870fc4c771e12436bff68902e4c49de10310de3bc",
-      "last_update": "2026-12-07T01:50:27+08:00"
+      "checksum": "8f1ca979a1b26b6c4281cdb2caac5df26af1a3b5b67467382da800502412db2d",
+      "last_update": "2026-12-07T19:04:03+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -810,15 +810,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "vicetuner_v2.1.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "filename": "vicetuner_v2.1.1.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "category": "Utilities & Tools",
-      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
-      "last_update": "2026-12-06T17:57:50+08:00"
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
+      "last_update": "2026-12-07T18:42:26+08:00"
     },
     {
       "id": "ps5-game-compressor",

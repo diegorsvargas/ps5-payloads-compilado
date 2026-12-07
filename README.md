@@ -66,7 +66,7 @@ The full catalogue as of the last scheduled build:
 | [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.4` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-04` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.5` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-06` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
-| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v0.4.1` | Utilities & Tools | See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and U… | `2026-12-07` |
+| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v0.5.1` | Utilities & Tools | See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and U… | `2026-12-07` |
 | [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.4.4` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-07` |
 | [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing fo… | `2026-11-04` |
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
@@ -108,7 +108,7 @@ The full catalogue as of the last scheduled build:
 | [marice/ps5-exporter](https://github.com/marice/ps5-exporter) | `v0.3.1` | Utilities & Tools | Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game stat… | `2026-10-20` |
 | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
 | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Utilities & Tools | Browser-based PS5 file explorer payload | `2026-06-19` |
-| [hsgod/ps5-fpsunlocker-gta6](https://github.com/hsgod/ps5-fpsunlocker-gta6) | `v2.1.0` | Utilities & Tools | ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better th… | `2026-12-06` |
+| [hsgod/ps5-fpsunlocker-gta6](https://github.com/hsgod/ps5-fpsunlocker-gta6) | `v2.1.1` | Utilities & Tools | ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better th… | `2026-12-07` |
 | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Utilities & Tools | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
 | [theghostonline/ps5-game-updater](https://theghostonline.dev/theghostonline/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-10-28` |
 | [marice/ps5-homeassistant](https://github.com/marice/ps5-homeassistant) | `v0.3.0` | Utilities & Tools | Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the gam… | `2026-10-23` |
